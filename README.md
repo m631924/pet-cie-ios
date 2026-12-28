@@ -23,12 +23,16 @@ Application mobile iOS permettant de créer et consulter des annonces d'animaux 
 
 ## 🎥 Démonstration vidéo
 
-Cliquez sur l'aperçu ci-dessous pour regarder la démonstration complète sur YouTube :
+Cliquez sur l'image ou sur le lien ci-dessous pour regarder la démonstration complète sur YouTube :
 
 <p align="center">
-  <a href="https://youtube.com" target="_blank">
-    <img src="https://youtube.com" alt="Démonstration vidéo Application iOS Pet&Cie" width="320">
+  <a href="https://www.youtube.com/shorts/ZvGyOyKGtQY" target="_blank">
+    <img src="https://ytimg.com" alt="Démonstration vidéo Application iOS Pet&Cie" width="320">
   </a>
+</p>
+
+<p align="center">
+  👉 <a href="https://www.youtube.com/shorts/ZvGyOyKGtQY" target="_blank"><strong>Voir la vidéo de démonstration sur YouTube</strong></a>
 </p>
 
 ---
